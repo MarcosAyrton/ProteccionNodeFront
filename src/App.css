@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import 'primeicons/primeicons.css';
+
+:root {
+  --bg-gradient: radial-gradient(1200px 600px at 10% -10%, rgba(168,85,247,0.25), transparent 60%),
+                 radial-gradient(1000px 500px at 110% 10%, rgba(59,130,246,0.25), transparent 60%),
+                 radial-gradient(1200px 600px at 50% 120%, rgba(16,185,129,0.20), transparent 60%);
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: #0a0b0f;
+  background-image: var(--bg-gradient);
+  color: #e5e7eb;
+}
+
+.glass {
+  backdrop-filter: blur(10px);
+  background: rgba(17, 24, 39, 0.55);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-medium transition;
+}
+.btn-primary {
+  @apply bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-600/20;
+}
+.btn-outline {
+  @apply border border-white/20 hover:border-white/40 text-white/90;
+}
+.input {
+  @apply w-full rounded-lg bg-white/5 border border-white/10 text-white placeholder-white/40 px-4 py-2 outline-none focus:border-indigo-400 transition;
+}
+.select {
+  @apply rounded-lg bg-white/5 border border-white/10 text-white px-3 py-2 outline-none focus:border-indigo-400;
+}
+.card {
+  /* Removed: @apply glass */
+  @apply rounded-2xl p-6 shadow-xl;
+}
+.table {
+  @apply w-full text-left;
+}
+.th, .td {
+  @apply px-3 py-2 border-b border-white/10;
+}
+.badge {
+  @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-semibold;
+}
+.badge-admin { @apply bg-indigo-500/20 text-indigo-200 border border-indigo-400/30; }
+.badge-mod { @apply bg-emerald-500/20 text-emerald-200 border border-emerald-400/30; }
+.badge-cli { @apply bg-slate-500/20 text-slate-200 border border-slate-400/30; }
